@@ -1,0 +1,147 @@
+{
+  "sources": {
+    "ML100K": {
+      "format": "ml100k",
+      "filename": "ml-100k.zip",
+      "archive_filename": "ml-100k(2).zip",
+      "sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+      "rows": 100000
+    },
+    "ML1M": {
+      "format": "ml1m",
+      "filename": "ml-1m.zip",
+      "archive_filename": "ml-1m(1).zip",
+      "sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+      "rows": 1000209
+    },
+    "AmazonBeauty": {
+      "format": "amazon2023",
+      "filename": "All_Beauty.jsonl.gz",
+      "archive_filename": "All_Beauty.jsonl(1).gz",
+      "sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+      "rows": 701528
+    }
+  },
+  "inputs": {
+    "data/ML100K_temporal.csv": {
+      "sha256": "0ca5c5d1b57e640717152b2e87798b0daedc640147cd130137cf9a3b51a6395f",
+      "rows": 1402,
+      "dataset": "ML100K"
+    },
+    "data/ML100K_future.csv": {
+      "sha256": "75b469ea377718cfe2d300a8e914e3ed666c38b5c69ab699d783484af44977f5",
+      "rows": 1500,
+      "dataset": "ML100K"
+    },
+    "data/ML100K_extended.csv": {
+      "sha256": "de2871337cb4b3fdbcd9a1ee9dbc8511b2bdbd85fbf1387c41d3c0bd35769376",
+      "rows": 6500,
+      "dataset": "ML100K"
+    },
+    "cross_study/ML100KTail.csv": {
+      "sha256": "aebb008c311eda5047d69f972b23f646f07bac3b87b84afe75bc27c279793ba1",
+      "rows": 11000,
+      "dataset": "ML100K"
+    },
+    "drift_study/ML100K.csv": {
+      "sha256": "78bcbbc4c7e0cd395b96cbe54743ac3598406bd8d7a6ae5dde856f582d0e9cfc",
+      "rows": 1681,
+      "dataset": "ML100K"
+    },
+    "raw_study/ML100K_new.csv": {
+      "sha256": "0fac74d8079fb9282f1387b4898094434cb560938b79b47501d99d037f2ccf7c",
+      "rows": 2800,
+      "dataset": "ML100K"
+    },
+    "raw_study/ML100K_scale.csv": {
+      "sha256": "3af4701bdc09665d905f8df5f928bac0927083e0d227af37d0333d0251197c98",
+      "rows": 50960,
+      "dataset": "ML100K"
+    },
+    "controlled_study/RealKnown.csv": {
+      "sha256": "b31436b475833c34c9b20f53cbd22c60c1b94f435156447e675975b5c1d60b6f",
+      "rows": 2060,
+      "dataset": "ML100K"
+    },
+    "final_study/RealKnown.csv": {
+      "sha256": "b31436b475833c34c9b20f53cbd22c60c1b94f435156447e675975b5c1d60b6f",
+      "rows": 2060,
+      "dataset": "ML100K"
+    },
+    "data/ML1M_temporal.csv": {
+      "sha256": "9ff4603c3adcac77e7dc33696b3e04f789103c55bea20efa6b2635c463e662e8",
+      "rows": 1440,
+      "dataset": "ML1M"
+    },
+    "data/ML1M_future.csv": {
+      "sha256": "27e02a35f877377fc143458b37fae13c3f0510e462cef7bb55087fadec4171c4",
+      "rows": 1500,
+      "dataset": "ML1M"
+    },
+    "data/ML1M_extended.csv": {
+      "sha256": "f1b408ccbfa1b24c3153ae98bc34d298e6bc0e2f8b09ea5dabc037f8acf75787",
+      "rows": 6500,
+      "dataset": "ML1M"
+    },
+    "final_study/ML1MTail.csv": {
+      "sha256": "d4e0409c21e5951beee3f75bfcec0e3371fef2cad274f6083fc732d882b9b2f6",
+      "rows": 11000,
+      "dataset": "ML1M"
+    },
+    "drift_study/ML1M.csv": {
+      "sha256": "1d03d598551f003023a336f7e23a7d2eb55e578612444aa351cf23d1ab5df457",
+      "rows": 2869,
+      "dataset": "ML1M"
+    },
+    "raw_study/ML1M_new.csv": {
+      "sha256": "eae46055b1f40c25622d56564661b21510302327d7b540de348e4498f790c0cd",
+      "rows": 2800,
+      "dataset": "ML1M"
+    },
+    "raw_study/ML1M_scale.csv": {
+      "sha256": "b9bfa3d366fc7ed3efe2287b61d1e3b233433afea0227620c5fa69d31a789df6",
+      "rows": 100010,
+      "dataset": "ML1M"
+    },
+    "data/ML1M_calendar_tail.csv": {
+      "sha256": "7d8a319d1935e1219fd192e9ca4b9536757729d113a64c64622ca662585d568c",
+      "rows": 6000,
+      "dataset": "ML1M"
+    },
+    "data/AmazonBeauty_temporal.csv": {
+      "sha256": "bf47727edfe94ab9d7ffa5900d44acead5c5da0605247f9daf719abb31d9b1ad",
+      "rows": 1440,
+      "dataset": "AmazonBeauty"
+    },
+    "data/AmazonBeauty_future.csv": {
+      "sha256": "325c2537ed6c6801b146d00c8f5e20cd062db0063bb885c2f1bc43c3153d8aca",
+      "rows": 1500,
+      "dataset": "AmazonBeauty"
+    },
+    "data/AmazonBeauty_extended.csv": {
+      "sha256": "01c6074d6d4f802d9328239d0c601e23c81f1fbb16c7f52a03dbd4ae74fbfb0f",
+      "rows": 8500,
+      "dataset": "AmazonBeauty"
+    },
+    "cross_study/AmazonBeautyTail.csv": {
+      "sha256": "3eaa7422fc227784e4e366d8cd46a8729cfef673ebf53718780a069d2415cd4e",
+      "rows": 11000,
+      "dataset": "AmazonBeauty"
+    },
+    "drift_study/AmazonBeauty.csv": {
+      "sha256": "b4b03146fdd02a94d98806dd136f7853eadecfe41d830ac1f107718be9dc6ad0",
+      "rows": 2880,
+      "dataset": "AmazonBeauty"
+    },
+    "raw_study/AmazonBeauty_new.csv": {
+      "sha256": "3e90b40ba325f85ab09ff4d98149e08a95a88cc42b03fed93c48958ec1689f4d",
+      "rows": 2800,
+      "dataset": "AmazonBeauty"
+    },
+    "raw_study/AmazonBeauty_scale.csv": {
+      "sha256": "cd7c47933458974958d969a37653b90de957967a5d5a4d83b19ef94bfe68bede",
+      "rows": 39298,
+      "dataset": "AmazonBeauty"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "base_dataset": "ML100K",
+  "warmup": 1000,
+  "test": 10000,
+  "source": "ml-100k(2).zip",
+  "source_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "offset": 89000,
+  "start": 891350845.0,
+  "end": 893286638.0,
+  "test_days": 22.040844907407408,
+  "users": 175,
+  "items": 1356,
+  "protocol": "Unthinned chronological tail; prior experimental overlap possible; replication, not blind test"
+}

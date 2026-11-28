@@ -1,0 +1,12 @@
+{
+  "base_dataset": "ML1M",
+  "warmup": 1000,
+  "test": 10000,
+  "source": "ml-1m(1).zip",
+  "source_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "offset": 989209,
+  "start": 1027963910,
+  "end": 1046454590,
+  "test_days": 197.84914351851853,
+  "protocol": "Unthinned chronological tail; overlaps prior 6000-event tail, not blind test"
+}

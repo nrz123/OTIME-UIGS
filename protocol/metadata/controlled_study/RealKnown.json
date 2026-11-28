@@ -1,0 +1,14 @@
+{
+  "warmup": 1054,
+  "base_dataset": "ML100K",
+  "test": 1006,
+  "users": 170,
+  "items": 528,
+  "eligible": 2587,
+  "future_events": 76346,
+  "test_span_days": 146.00746527777778,
+  "protocol": "45-day prefix <=24/day; next 150 days known entities only <=12/day; natural timestamps",
+  "source": "ml-100k(2).zip",
+  "source_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "sample_seed": 20261126
+}

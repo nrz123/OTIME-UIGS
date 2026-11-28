@@ -1,0 +1,14 @@
+{
+  "dataset": "AmazonBeauty",
+  "source": "All_Beauty.jsonl(1).gz",
+  "sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "start": 1443846527.0,
+  "end": 1474950527.0,
+  "full_events": 54851,
+  "events": 2880,
+  "warmup": 360,
+  "test": 2520,
+  "span_days": 314.89413194444444,
+  "calendar_sample_cap": 8,
+  "sample_seed": 20261126
+}

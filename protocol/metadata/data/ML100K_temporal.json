@@ -1,0 +1,17 @@
+{
+  "source": "ml-100k(1).zip",
+  "source_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "start_day": 10194,
+  "calendar_days": 120,
+  "split_day": 10254,
+  "max_per_day": 12,
+  "selection_seed": 20261126,
+  "available": 45924,
+  "count": 1402,
+  "warmup": 688,
+  "tested": 714,
+  "span_days": 118.85372685185185,
+  "test_span_days": 58.936261574074074,
+  "user_count": 391,
+  "item_count": 651
+}

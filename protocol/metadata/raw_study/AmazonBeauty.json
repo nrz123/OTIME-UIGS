@@ -1,0 +1,38 @@
+{
+  "source": "All_Beauty.jsonl(1).gz",
+  "sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "hash_matches": true,
+  "rows": 701528,
+  "users": 631986,
+  "items": 112565,
+  "first": "2000-11-01 04:24:18+00:00",
+  "last": "2023-09-09 00:39:36.665999889+00:00",
+  "old_intervals": [
+    [
+      973052658.0,
+      1434006089.0
+    ],
+    [
+      1435190600.0,
+      1436634624.0
+    ],
+    [
+      1424823798.0,
+      1435186149.0
+    ],
+    [
+      1436634793.0,
+      1443846194.0
+    ]
+  ],
+  "available_new_run": 640279,
+  "new_offset": 61249,
+  "new_count": 2800,
+  "new_start": 1443846527.0,
+  "new_end": 1446050395.0,
+  "new_no_overlap": true,
+  "scale_offset": 513135,
+  "scale_count": 39288,
+  "scale_days": 89.99962943287083,
+  "scale_max_90day_events": 39288
+}

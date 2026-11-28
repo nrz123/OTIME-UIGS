@@ -1,0 +1,12 @@
+{
+  "source": "ml-100k(1).zip",
+  "source_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "prior_end": 891227814.0,
+  "warmup": 1000,
+  "train_end": 5000,
+  "holdout": 1500,
+  "start": 891227851.0,
+  "end_train": 891450817.0,
+  "end": 891548567.0,
+  "test_start": 891290565.0
+}

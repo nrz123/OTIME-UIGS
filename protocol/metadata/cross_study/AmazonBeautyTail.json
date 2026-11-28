@@ -1,0 +1,14 @@
+{
+  "base_dataset": "AmazonBeauty",
+  "warmup": 1000,
+  "test": 10000,
+  "source": "All_Beauty.jsonl(1).gz",
+  "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "offset": 690528,
+  "start": 1674847765.246,
+  "end": 1694219976.666,
+  "test_days": 214.05560587962745,
+  "users": 10655,
+  "items": 4350,
+  "protocol": "Unthinned chronological tail; prior experimental overlap possible; replication, not blind test"
+}

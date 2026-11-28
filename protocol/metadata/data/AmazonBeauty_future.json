@@ -1,0 +1,10 @@
+{
+  "source": "All_Beauty.jsonl.gz",
+  "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "after_day": 16611,
+  "count": 1500,
+  "start_timestamp": 1435190600.0,
+  "end_timestamp": 1436634624.0,
+  "warmup": 900,
+  "test": 600
+}

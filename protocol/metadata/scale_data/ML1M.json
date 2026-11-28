@@ -1,0 +1,9 @@
+{
+  "source": "ml-1m.zip",
+  "source_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "rows": 1000209,
+  "users": 6040,
+  "items": 3706,
+  "offset": 0,
+  "count": 50010
+}

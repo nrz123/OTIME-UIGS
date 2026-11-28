@@ -1,0 +1,12 @@
+{
+  "source": "ml-1m.zip",
+  "source_sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "prior_end": 968654215.0,
+  "warmup": 1000,
+  "train_end": 5000,
+  "holdout": 1500,
+  "start": 968654231.0,
+  "end_train": 968886384.0,
+  "end": 968952024.0,
+  "test_start": 968735243.0
+}

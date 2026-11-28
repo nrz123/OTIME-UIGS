@@ -1,0 +1,10 @@
+{
+  "source": "ml-100k(1).zip",
+  "source_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "after_day": 10314,
+  "count": 1500,
+  "start_timestamp": 891169965.0,
+  "end_timestamp": 891227814.0,
+  "warmup": 900,
+  "test": 600
+}

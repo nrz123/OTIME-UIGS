@@ -1,0 +1,41 @@
+# Local datasets, generated predictions, statistics and metadata
+/raw_datasets/
+/data/
+/results/
+/scale_data/
+/local_test/
+*.csv
+*.json
+*.tmp
+*.zip
+*.gz
+*.jsonl
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
+*.pdf
+*.docx
+*.eps
+*.png
+# Explicitly reviewed aggregate tables and protocol metadata
+!/protocol/**/*.json
+!/protocol/**/*.csv
+!/paper_results/**/*.csv
+# Local environment / secrets
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.idea/
+.vscode/
+.env
+.env.*
+.DS_Store
+Thumbs.db

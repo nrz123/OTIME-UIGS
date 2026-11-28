@@ -1,0 +1,14 @@
+{
+  "dataset": "ML1M",
+  "source": "ml-1m(1).zip",
+  "sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+  "start": 968952048.0,
+  "end": 1000056048.0,
+  "full_events": 524386,
+  "events": 2869,
+  "warmup": 360,
+  "test": 2509,
+  "span_days": 314.73712962962964,
+  "calendar_sample_cap": 8,
+  "sample_seed": 20261126
+}

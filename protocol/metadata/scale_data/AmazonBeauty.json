@@ -1,0 +1,9 @@
+{
+  "source": "All_Beauty.jsonl.gz",
+  "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "rows": 701528,
+  "users": 631986,
+  "items": 112565,
+  "offset": 0,
+  "count": 50010
+}

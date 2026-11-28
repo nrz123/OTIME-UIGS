@@ -1,0 +1,38 @@
+{
+  "source": "ml-100k(2).zip",
+  "sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "hash_matches": true,
+  "rows": 100000,
+  "users": 943,
+  "items": 1682,
+  "first": "1997-09-20 03:05:10+00:00",
+  "last": "1998-04-22 23:10:38+00:00",
+  "old_intervals": [
+    [
+      874724710.0,
+      882827020.0
+    ],
+    [
+      891169965.0,
+      891227814.0
+    ],
+    [
+      891227851.0,
+      891548567.0
+    ],
+    [
+      880776981.0,
+      891045943.0
+    ]
+  ],
+  "available_new_run": 6440,
+  "new_offset": 93560,
+  "new_count": 2800,
+  "new_start": 891548579.0,
+  "new_end": 892132171.0,
+  "new_no_overlap": true,
+  "scale_offset": 18271,
+  "scale_count": 50950,
+  "scale_days": 89.99844907407407,
+  "scale_max_90day_events": 50950
+}

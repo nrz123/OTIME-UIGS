@@ -1,0 +1,17 @@
+{
+  "source": "All_Beauty.jsonl.gz",
+  "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "start_day": 16491,
+  "calendar_days": 120,
+  "split_day": 16551,
+  "max_per_day": 12,
+  "selection_seed": 20261126,
+  "available": 11349,
+  "count": 1440,
+  "warmup": 720,
+  "tested": 720,
+  "span_days": 119.93461805555556,
+  "test_span_days": 59.831747685185185,
+  "user_count": 1432,
+  "item_count": 919
+}

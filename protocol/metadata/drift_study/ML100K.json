@@ -1,0 +1,14 @@
+{
+  "dataset": "ML100K",
+  "source": "ml-100k(2).zip",
+  "sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+  "start": 874724710.0,
+  "end": 893214310.0,
+  "full_events": 99637,
+  "events": 1681,
+  "warmup": 353,
+  "test": 1328,
+  "span_days": 168.07814814814816,
+  "calendar_sample_cap": 8,
+  "sample_seed": 20261126
+}

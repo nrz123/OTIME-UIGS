@@ -1,0 +1,12 @@
+{
+  "source": "All_Beauty.jsonl.gz",
+  "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+  "prior_end": 1436634624.0,
+  "warmup": 1000,
+  "train_end": 7000,
+  "holdout": 1500,
+  "start": 1436634793.0,
+  "end_train": 1442476165.0,
+  "end": 1443846194.0,
+  "test_start": 1437449277.0
+}
