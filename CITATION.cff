@@ -6,6 +6,17 @@ authors:
   - family-names: "Ning"
     given-names: "RunZe"
     affiliation: "Independent Researcher, Chizhou, Anhui, China"
-repository-code: "https://github.com/nrz123/OTIME-UIGS"
-version: "1.0.0"
+abstract: >-
+  OTIME maps each user-item interaction to a reusable coordinate in a unified
+  Euclidean space. Its three-source geometric objective combines user and item
+  residual profiles with rating residuals. A coupled temporal kernel modulates
+  supervision and retrieval; exact sparse retrieval and selective coordinate
+  maintenance support streaming recommendation.
+keywords:
+  - recommender systems
+  - streaming recommendation
+  - metric learning
+  - continual learning
+  - sparse retrieval
 license: MIT
+repository-code: "https://github.com/nrz123/OTIME-UIGS"

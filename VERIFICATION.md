@@ -1,20 +1,28 @@
-# Packaging verification
+# Packaging and reproducibility verification
 
-Executed locally in the available Linux CPU environment (Python 3.13.5; original direct dependency versions listed in `requirements-reproduction.txt`).
+## Public repository snapshot checked
 
-| Check | Observed result |
-| --- | --- |
-| Original Python files | 69/69 SHA-256 identical to source-only archive |
-| Input reconstruction | 24/24 real-data CSVs byte-identical to the original archive, using authorized local copies of the three raw archives |
-| Original automated tests | 28 passed (7.28 s in this environment) |
-| Data-free synthetic smoke test | 200 warmup + 100 test; RMSE 0.9850481332; 100 exact checks; max weight error 3.89e-16; drift bound violation 0 |
-| Real ML100K smoke test | 200 warmup + 100 test; RMSE 1.0990962099; 100 exact checks; max weight error 2.78e-16; drift bound violation 0 |
-| Numerical plot generation | Both plots generated (PDF and PNG) from archived aggregate CSVs |
+- Repository: https://github.com/nrz123/OTIME-UIGS
+- Public branch: `main`
+- Latest public commit checked: `7a6a8a581f86fe2dd62a00d2349cc37e185bcb16` (28 November 2026)
+- GitHub Actions CPU-test workflow: successful for the checked public commit. That workflow runs dependency installation, `pip check`, `pytest`, and the synthetic smoke test; it does not run the full paper experiment suite.
+- The remote repository has no GitHub Release yet. The two obsolete template files and the empty About settings remain to be removed/applied by the maintainer.
 
-These are packaging checks, not a new formal experimental round. The shared environment has an unrelated pre-existing MoviePy/Pillow dependency conflict reported by `pip check`; neither library is required by the core code. A completely fresh dependency installation, Windows execution, GitHub Actions remote run and full paper-scale rerun have not been verified. The author subsequently confirmed the MIT licensing choice, author metadata, applicable dataset terms and independent verification. The exact remote release and journal-specific requirements remain to be checked. This metadata-only update does not rerun experiments.
+## Local checks for the source snapshot accompanying this manuscript update
 
-## One-command comparison update
+- Python: 3.13.5, Linux x86-64, CPU environment
+- `python -m pytest -q`: 31 passed in 7.57 s
+- `python smoke_test.py`: passed; 100 exact retrieval checks, RMSE 0.985048, MAE 0.755715, maximum weight error 3.89e-16, drift-bound violation 0
+- `python run_all.py --dry-run --skip-prepare --jobs 1`: 55 planned steps listed
+- Default full launcher: 56 steps including data reconstruction
+- `python paper_compare.py --results-root paper_results --out local_test/archive_check --archive-check`: all 177 displayed numeric cells in Tables 2--8 mapped to the archived reference tables; 123 non-timing cells matched at displayed precision and 54 timing cells were classified as hardware-dependent. This is a format/mapping check, not a rerun.
+- Original Python files: 69/69 SHA-256 identical to the archived source-only package
+- Reconstructed input CSVs: 24/24 were previously verified byte-identical to the archived inputs; this was not repeated in the current audit because raw source archives were not mounted in this workspace
+- Full 56-step experiment chain: not rerun in this audit
+- Windows full experiment execution: not verified
 
-The archive-only formatting check reconstructed all 177 displayed numeric cells of Tables 2–8 (including 54 timing-related cells) exactly from the archived aggregate CSVs. This validates the table mapping, not a new experimental round. Three added tests verify the archive mapping, deliberate changes to local metrics, missing-row rejection and explicit archive-only mode. The calendar and no-geometry dependency ordering was corrected, and every invocation uses a new isolated work directory. Original study/model Python files remain unchanged. Full execution of the 56-step suite and Windows operation have not been verified. CPU timing differences are descriptive only.
+These are packaging and functional checks, not a new experimental round. The archived aggregate values in `paper_results/` remain reference data. A local rerun must be compared against them; do not substitute reference values for missing results. CPU timing differences across machines are descriptive only.
 
-Observed in this update: **31/31 pytest tests passed** (7.82 s, Linux CPU). The isolated-workspace test verified all 24 actual prepared CSVs, restored metadata and validation tables, checked all three raw archive aliases, and confirmed that a stale result summary was not copied. The isolated copy also passed the three comparison tests. The full experiment chain was not rerun.
+## Repository synchronization still required
+
+Apply the documentation patch supplied with the manuscript update, remove `CITATION.cff.template` and `LICENSE-MIT.template.txt`, set the About description/topics, and confirm that the post-update GitHub Actions run passes. Only then create a versioned Release. Do not add a version or DOI to `CITATION.cff` until it exists.
