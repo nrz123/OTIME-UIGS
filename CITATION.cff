@@ -7,3 +7,5 @@ authors:
     given-names: "RunZe"
     affiliation: "Independent Researcher, Chizhou, Anhui, China"
 repository-code: "https://github.com/nrz123/OTIME-UIGS"
+version: "1.0.0"
+license: MIT
