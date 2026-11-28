@@ -2,9 +2,11 @@
 
 \[!\[CPU tests](https://github.com/nrz123/OTIME-UIGS/actions/workflows/tests.yml/badge.svg)](https://github.com/nrz123/OTIME-UIGS/actions/workflows/tests.yml)
 
+\[!\[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 
-\[!\[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)**Author:** RunZe Ning (Independent Researcher, Chizhou, Anhui, China)  
+
+**Author:** RunZe Ning (Independent Researcher, Chizhou, Anhui, China)  
 **Repository:** [https://github.com/nrz123/OTIME-UIGS](https://github.com/nrz123/OTIME-UIGS)  
 **Manuscript status:** Author-approved submission candidate; not represented as submitted, accepted or published.
 
