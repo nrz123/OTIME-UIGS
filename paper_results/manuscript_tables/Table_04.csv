@@ -1,0 +1,4 @@
+Dataset,Selective (ms),Full (ms),Maintenance saving,Total CPU saving,RMSE Δ / upper bound
+ML-100K,1.487,12.062,87.67%,58.24%,0.00673 / 0.01174
+ML-1M,1.523,12.284,87.60%,57.82%,0.00101 / 0.00834
+Beauty,1.476,13.164,88.79%,60.81%,−0.00051 / 0.00079
