@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "OTIME: A Unified Interaction Geometric Space for Streaming Recommendation"
+type: software
+authors:
+  - family-names: "Ning"
+    given-names: "RunZe"
+    affiliation: "Independent Researcher, Chizhou, Anhui, China"
+repository-code: "https://github.com/nrz123/OTIME-UIGS"

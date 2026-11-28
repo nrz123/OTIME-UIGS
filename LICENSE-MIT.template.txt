@@ -1,5 +1,5 @@
 DRAFT ONLY — NOT AN EFFECTIVE LICENSE GRANT.
-After confirming copyright ownership and third-party code rights, replace the placeholder, remove this notice, and save as LICENSE if MIT is the license chosen by the rights holders.
+Proposed copyright notice for author review: Copyright (c) 2026 RunZe Ning. The proposed notice is not a determination of ownership. Confirm copyright ownership, third-party code rights, year and license choice; only then replace the placeholder, remove this notice and save as LICENSE if MIT is authorized.
 
 MIT License
 

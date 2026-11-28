@@ -1,12 +1,16 @@
-# Before public release
+# Release and submission checklist
 
-This is a prepared public repository candidate, not a released or journal-approved artifact.
+## Confirmed by the author
 
-- Confirm software copyright and third-party notices; choose the license with the rights holders. The MIT template does not grant rights. Rename the completed template to `LICENSE` only after authorization.
-- Complete author names and approved author order in `CITATION.cff.template`, rename to `CITATION.cff`, and check it. Add only confirmed version, repository URL and DOI; do not invent a DOI or publication record.
-- Confirm whether the target journal requires anonymous review access. If required, do not expose identity or commit history prematurely.
-- Verify dataset terms and whether the selected aggregate tables may be redistributed. No raw or row-level interaction data is needed in the public repo.
-- Review the code and metadata for sensitive information and check `git status` before committing. Keep `raw_datasets`, `data`, `results`, generated study CSV/JSON and local environments out of Git.
-- Run `python -m pytest -q`, `python smoke_test.py`, then reconstruct authorized real data and rerun the desired studies. Commit only the reviewed public files.
-- Create a GitHub repository, initially private if review or ownership is unresolved. After approval, publish the appropriate version (e.g. tag `v1.0.0`) and optionally archive that release through Zenodo. Add the confirmed persistent link to the manuscript and supplementary material; do not alter research results.
-- Review the final code availability and AI-assistance declarations. The GitHub workflow is supplied but has not yet run on GitHub.
+- Sole author: RunZe Ning; repository: https://github.com/nrz123/OTIME-UIGS. The author confirms that the latest code is uploaded and accessible to reviewers.
+- Rights to release the software and the MIT license choice are confirmed. See `LICENSE`. Dataset and third-party dependency terms remain separate.
+- Applicable data use, ethics and consent requirements have been checked and satisfied by the author. No raw or row-level interaction data is included in this package.
+- The author confirms independent verification of the implementation, experimental results, references and manuscript, and approves submission to KAIS.
+
+## Remaining checks
+
+- Apply the updated metadata and `LICENSE` to the remote repository; delete `LICENSE-MIT.template.txt`. This package does not itself push changes to GitHub.
+- Verify reviewer access, the exact commit associated with the manuscript, and any journal-specific anonymous review requirements. Add a release tag or archival DOI only when actually issued. No ORCID was provided.
+- Review aggregate result redistribution permissions, third-party notices, sensitive information and `git status` before committing. Keep `raw_datasets`, `data`, `results`, generated study CSV/JSON and local environments out of Git.
+- Run `python -m pytest -q`, `python smoke_test.py`, and follow `REPRODUCIBILITY.md` for full reproduction. GitHub Actions and a new full experiment-chain run have not been independently verified in this update.
+- Confirm current journal formatting, editable source requirements, and the actual submission date before uploading. No submission or acceptance is claimed.

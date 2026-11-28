@@ -1,5 +1,9 @@
 # OTIME: A Unified Interaction Geometric Space for Streaming Recommendation
 
+**Author:** RunZe Ning (Independent Researcher, Chizhou, Anhui, China)  
+**Repository:** [https://github.com/nrz123/OTIME-UIGS](https://github.com/nrz123/OTIME-UIGS)  
+**Manuscript status:** Author-approved submission candidate; not represented as submitted, accepted or published.
+
 Research implementation accompanying the KAIS submission candidate. OTIME represents each user–item interaction as a point in a Unified Interaction Geometric Space (UIGS). A three-source geometric objective combines user and item residual profiles with rating residuals. A coupled temporal kernel modulates supervision and retrieval without introducing a time coordinate. Sparse influence retrieval and selective coordinate refresh reuse historical coordinates while new feedback updates the model.
 
 The main demonstrated benefits are geometric fidelity on the two MovieLens tails under the stated reliable-pair protocol, exact sparse retrieval on the current cache, and maintenance savings relative to full remapping of the same architecture. The sparse Amazon stream does not establish the same geometric advantage. The work does not claim universal improvements in accuracy or runtime. Recent-method comparisons are independent causal rating adaptations, not official reproductions.
@@ -88,4 +92,4 @@ The report requires all primary table rows, refuses missing or duplicate require
 
 ## Citation and licensing
 
-The manuscript is a submission candidate, not an accepted or published article. Author names, the repository URL, software version tag, and any archive DOI must be confirmed by the authors before public release. `CITATION.cff.template` is a draft, not a completed citation. `LICENSE-MIT.template.txt` is a suggested license only; no new licensing grant is made by this package. See [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md). Dataset terms remain separate from any software license.
+The author is RunZe Ning. Use [CITATION.cff](CITATION.cff) for software citation. The author confirms that the latest code has been uploaded and is accessible to reviewers. The software is licensed under the [MIT License](LICENSE). Dataset terms and third-party dependency licenses remain separate. No release tag or archival DOI has been confirmed. See [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) for remaining release and submission checks.

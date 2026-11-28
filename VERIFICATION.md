@@ -11,7 +11,7 @@ Executed locally in the available Linux CPU environment (Python 3.13.5; original
 | Real ML100K smoke test | 200 warmup + 100 test; RMSE 1.0990962099; 100 exact checks; max weight error 2.78e-16; drift bound violation 0 |
 | Numerical plot generation | Both plots generated (PDF and PNG) from archived aggregate CSVs |
 
-These are packaging checks, not a new formal experimental round. The shared environment has an unrelated pre-existing MoviePy/Pillow dependency conflict reported by `pip check`; neither library is required by the core code. A completely fresh dependency installation, Windows execution, GitHub Actions remote run and full paper-scale rerun have not been verified. The author must still confirm licensing, citation metadata, data-sharing terms and journal-specific requirements before publication.
+These are packaging checks, not a new formal experimental round. The shared environment has an unrelated pre-existing MoviePy/Pillow dependency conflict reported by `pip check`; neither library is required by the core code. A completely fresh dependency installation, Windows execution, GitHub Actions remote run and full paper-scale rerun have not been verified. The author subsequently confirmed the MIT licensing choice, author metadata, applicable dataset terms and independent verification. The exact remote release and journal-specific requirements remain to be checked. This metadata-only update does not rerun experiments.
 
 ## One-command comparison update
 
